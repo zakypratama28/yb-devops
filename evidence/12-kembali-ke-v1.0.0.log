@@ -1,0 +1,15 @@
+[deploy] dev: v1.0.0-1-g7011662-dirty -> v1.0.0
+ Container kyapp-dev Recreate 
+ Container kyapp-dev Recreated 
+ Container kyapp-dev Starting 
+ Container kyapp-dev Started 
+smoke OK: http://127.0.0.1:18081
+[deploy] OK dev=v1.0.0
+[promote] v1.0.0: dev -> stg (image id: f405f79bf126)
+[deploy] stg: v1.0.0-1-g7011662-dirty -> v1.0.0
+ Container kyapp-stg Recreate 
+ Container kyapp-stg Recreated 
+ Container kyapp-stg Starting 
+ Container kyapp-stg Started 
+smoke OK: http://127.0.0.1:18082
+[deploy] OK stg=v1.0.0

@@ -1,0 +1,12 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     LIMIT IN    Anywhere                   # ssh
+80/tcp                     LIMIT IN    Anywhere                   # http
+22/tcp (v6)                LIMIT IN    Anywhere (v6)              # ssh
+80/tcp (v6)                LIMIT IN    Anywhere (v6)              # http
+

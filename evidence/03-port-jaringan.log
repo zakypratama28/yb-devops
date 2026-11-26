@@ -1,0 +1,27 @@
+== ufw
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     LIMIT IN    Anywhere                   # ssh
+80/tcp                     LIMIT IN    Anywhere                   # http
+22/tcp (v6)                LIMIT IN    Anywhere (v6)              # ssh
+80/tcp (v6)                LIMIT IN    Anywhere (v6)              # http
+
+== listening
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                         
+LISTEN 0      511        127.0.0.1:14818      0.0.0.0:*    users:(("MainThread",pid=409041,fd=31))                                                                                        
+LISTEN 0      128        127.0.0.1:45307      0.0.0.0:*    users:(("code-661626d0e7",pid=483831,fd=9))                                                                                    
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=5861,fd=5),("nginx",pid=5860,fd=5),("nginx",pid=5859,fd=5),("nginx",pid=5858,fd=5),("nginx",pid=5856,fd=5))
+LISTEN 0      128          0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=913,fd=6))                                                                                                  
+LISTEN 0      4096       127.0.0.1:18082      0.0.0.0:*    users:(("docker-proxy",pid=485102,fd=8))                                                                                       
+LISTEN 0      4096       127.0.0.1:18081      0.0.0.0:*    users:(("docker-proxy",pid=484626,fd=8))                                                                                       
+LISTEN 0      511             [::]:80            [::]:*    users:(("nginx",pid=5861,fd=6),("nginx",pid=5860,fd=6),("nginx",pid=5859,fd=6),("nginx",pid=5858,fd=6),("nginx",pid=5856,fd=6))
+LISTEN 0      128             [::]:22            [::]:*    users:(("sshd",pid=913,fd=7))                                                                                                  
+== containers
+NAMES       STATUS                 PORTS
+kyapp-stg   Up 2 hours (healthy)   127.0.0.1:18082->8080/tcp
+kyapp-dev   Up 2 hours (healthy)   127.0.0.1:18081->8080/tcp
