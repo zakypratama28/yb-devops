@@ -1,3 +1,4 @@
 .state/
 logs/
-approvals/*.approved
+actions-runner/
+*.save
