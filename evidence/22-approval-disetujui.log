@@ -1,0 +1,8 @@
+Setujui bc2e057 untuk beta? ketik APPROVE: 2026-11-26T11:21:38+07:00 oleh root menyetujui bc2e057 -> beta
+[promote] bc2e057: stg -> beta (image id: f22856a7777c)
+[dry-run] beta bc2e057 config valid
+exit=0
+Setujui bc2e057 untuk live? ketik APPROVE: 2026-11-26T11:21:56+07:00 oleh root menyetujui bc2e057 -> live
+[promote] bc2e057: stg -> live (image id: f22856a7777c)
+[dry-run] live bc2e057 config valid
+exit=0

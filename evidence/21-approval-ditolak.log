@@ -1,0 +1,4 @@
+[BLOCKED] beta butuh approval manual. Jalankan: ./scripts/approve.sh beta bc2e057
+exit=2
+[BLOCKED] live butuh approval manual. Jalankan: ./scripts/approve.sh live bc2e057
+exit=2

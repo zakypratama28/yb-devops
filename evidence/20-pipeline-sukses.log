@@ -1,0 +1,101 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 368B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/php:8.3-cli-alpine
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 59B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/php:8.3-cli-alpine@sha256:6af812ec8035623727a7a9bfa41c6e8838e93dcad82e9119f33d9da130c5a472
+#5 resolve docker.io/library/php:8.3-cli-alpine@sha256:6af812ec8035623727a7a9bfa41c6e8838e93dcad82e9119f33d9da130c5a472 0.0s done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 CACHED
+
+#7 [3/3] COPY index.php start.sh ./
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:625b23e7bc6f3f613b31ef7da71d89930c6b5a8b383f75267bdee0f8ffdcbe4f done
+#8 exporting config sha256:c4ad98f60d91c9f91dc3d4295ec8424fea93e90c96681cd77d583f9ea0ade20e done
+#8 exporting attestation manifest sha256:63d98a465f85917eb07c847ef016faf749e05350e8c66a87989928e15b8d618f done
+#8 exporting manifest list sha256:d1bf4de386e5d06c2b5f4efff926e364ec14f6c63939a85c1f1b9ad5f94ee170 done
+#8 naming to docker.io/library/ybdemo:bc2e057 done
+#8 unpacking to docker.io/library/ybdemo:bc2e057 done
+#8 DONE 0.1s
+smoke OK: http://127.0.0.1:18099
+[deploy] dev: 2386ac4 -> bc2e057
+ Container kyapp-dev Recreate 
+ Container kyapp-dev Recreated 
+ Container kyapp-dev Starting 
+ Container kyapp-dev Started 
+smoke OK: http://127.0.0.1:18081
+[deploy] OK dev=bc2e057
+[promote] bc2e057: dev -> stg (image id: d1bf4de386e5)
+[deploy] stg: 4839669 -> bc2e057
+ Container kyapp-stg Recreate 
+ Container kyapp-stg Recreated 
+ Container kyapp-stg Starting 
+ Container kyapp-stg Started 
+smoke OK: http://127.0.0.1:18082
+[deploy] OK stg=bc2e057
+[pipeline] OK bc2e057 di dev dan stg
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 368B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/php:8.3-cli-alpine
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 59B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/php:8.3-cli-alpine@sha256:6af812ec8035623727a7a9bfa41c6e8838e93dcad82e9119f33d9da130c5a472
+#5 resolve docker.io/library/php:8.3-cli-alpine@sha256:6af812ec8035623727a7a9bfa41c6e8838e93dcad82e9119f33d9da130c5a472 0.0s done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 CACHED
+
+#7 [3/3] COPY index.php start.sh ./
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:625b23e7bc6f3f613b31ef7da71d89930c6b5a8b383f75267bdee0f8ffdcbe4f done
+#8 exporting config sha256:c4ad98f60d91c9f91dc3d4295ec8424fea93e90c96681cd77d583f9ea0ade20e done
+#8 exporting attestation manifest sha256:3179ccdd74456a969147d8f70e5752b1e3dd9c1e274fcbc20c575ea3da1a4db3 done
+#8 exporting manifest list sha256:f22856a7777cecb5c022d706b73fbb60289ec37b9cfafb0acc44c1ec631fad98 done
+#8 naming to docker.io/library/ybdemo:bc2e057 done
+#8 unpacking to docker.io/library/ybdemo:bc2e057 done
+#8 DONE 0.0s
+curl: (56) Recv failure: Connection reset by peer
+smoke OK: http://127.0.0.1:18099
+[deploy] dev: bc2e057 -> bc2e057
+ Container kyapp-dev Running 
+smoke OK: http://127.0.0.1:18081
+[deploy] OK dev=bc2e057
+[promote] bc2e057: dev -> stg (image id: f22856a7777c)
+[deploy] stg: bc2e057 -> bc2e057
+ Container kyapp-stg Running 
+smoke OK: http://127.0.0.1:18082
+[deploy] OK stg=bc2e057
+[pipeline] OK bc2e057 di dev dan stg
