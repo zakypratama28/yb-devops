@@ -1,0 +1,10 @@
+== port 18081
+{"status":"OK"}
+{"version":"2386ac4","commit":"2386ac4"}
+{"environment":"development"}
+== port 18082
+{"status": "OK", "uptime_s": 48321}
+{"version": "4839669", "commit": "4839669"}
+{"environment": "staging"}
+/kyapp-dev sha256:38a6eb6a71013c6190eb56539e81ef3e01cb21b70ec1c70fb6233116104f35e4
+/kyapp-stg sha256:70fc4bc748b631b105d8321d4169609514a62e2bf3b8ffcf1118699b50aaa36f
